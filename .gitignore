@@ -1,0 +1,34 @@
+# --- Android / Gradle ---
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.keystore
+*.jks
+.idea/
+*.iml
+# --- Результаты прогонов (генерируются; примеры отчётов лежат в корне) ---
+allure-results/
+allure-report/
+!tools/samples/allure-results/
+analysis/
+reports/*
+!reports/.gitkeep
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+# --- ОС / редакторы ---
+.DS_Store
+*.log
+.vscode/
