@@ -1,6 +1,7 @@
 package com.qa.taskexpense.tests
 
 import com.qa.taskexpense.framework.BaseUiTest
+import com.qa.taskexpense.framework.DeviceUtils
 import com.qa.taskexpense.screens.ExpenseScreen
 import com.qa.taskexpense.screens.MainScreen
 import io.qameta.allure.kotlin.Description
@@ -65,7 +66,7 @@ class PermissionTest : BaseUiTest() {
             MainScreen.openAddExpense()
             ExpenseScreen.tapTagLocation()
         }
-        step("Allow location in the system dialog") { device.permissions.allowViaDialog() }
+        step("Allow location in the system dialog") { DeviceUtils.allowForegroundPermission() }
         step("Location is tagged") { ExpenseScreen.assertLocationStatus("Location tagged") }
     }
 

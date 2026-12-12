@@ -2,7 +2,11 @@ package com.qa.taskexpense.framework
 
 import android.Manifest
 import android.os.Bundle
+import android.os.Environment
+import io.qameta.allure.android.AllureAndroidLifecycle
 import io.qameta.allure.android.runners.AllureAndroidJUnitRunner
+import io.qameta.allure.kotlin.FileSystemResultsWriter
+import java.io.File
 
 /**
  * Instrumentation runner = раннер Allure (регистрирует Allure RunListener, поэтому каждый JUnit-тест
@@ -20,6 +24,14 @@ class QaTestRunner : AllureAndroidJUnitRunner() {
         grantStoragePermissions()
         super.onCreate(arguments)
     }
+
+    // По умолчанию allure-kotlin пишет в приватный files/ приложения, а Gradle удаляет APK после прогона
+    // вместе с результатами. Поэтому пишем в общее хранилище: /sdcard/allure-results.
+    @Suppress("DEPRECATION")
+    override fun createAllureAndroidLifecycle(): AllureAndroidLifecycle =
+        AllureAndroidLifecycle(
+            FileSystemResultsWriter { File(Environment.getExternalStorageDirectory(), "allure-results") }
+        )
 
     private fun grantStoragePermissions() {
         val pkg = targetContext.packageName
