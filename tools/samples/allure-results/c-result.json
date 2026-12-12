@@ -1,0 +1,2 @@
+{"uuid":"c","historyId":"h-c","name":"sync_success_importsRemoteTasks","fullName":"com.qa.taskexpense.tests.NetworkTest.sync_success_importsRemoteTasks","status":"broken",
+ "statusDetails":{"message":"android.os.DeadObjectException: Process crashed","trace":"INSTRUMENTATION_ABORTED: System has crashed."},"links":[{"name":"TC-601","type":"tms"}]}

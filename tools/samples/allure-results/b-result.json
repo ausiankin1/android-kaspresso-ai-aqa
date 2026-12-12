@@ -1,0 +1,3 @@
+{"uuid":"b","historyId":"h-b","name":"tipBanner_visibleAfterFixedSleep_isFlaky","fullName":"com.qa.taskexpense.tests.KnownIssuesTest.tipBanner_visibleAfterFixedSleep_isFlaky","status":"failed",
+ "statusDetails":{"message":"java.lang.AssertionError: Tip banner should be visible after 700 ms","trace":"at org.junit.Assert.assertTrue\n\tat com.qa.taskexpense.tests.KnownIssuesTest.tipBanner(KnownIssuesTest.kt:49)"},
+ "links":[{"name":"TC-701","type":"tms"}],"steps":[{"name":"Wait a fixed 700 ms (anti-pattern)","status":"passed"}]}

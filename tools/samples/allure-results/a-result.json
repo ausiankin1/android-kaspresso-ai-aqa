@@ -1,0 +1,6 @@
+{"uuid":"a","historyId":"h-a","name":"addDecimalExpenses_totalIsExact","fullName":"com.qa.taskexpense.tests.ExpenseFlowTest.addDecimalExpenses_totalIsExact","status":"failed","start":1000,"stop":6000,
+ "statusDetails":{"message":"java.lang.AssertionError: Expected: view has text \"Total: $16.49\" but: was \"Total: $15.00\"","trace":"java.lang.AssertionError: view has text Total: $16.49 but was Total: $15.00\n\tat com.qa.taskexpense.screens.MainScreen.assertExpenseTotal(MainScreen.kt:98)"},
+ "labels":[{"name":"epic","value":"Task & Expense Tracker"},{"name":"feature","value":"Expenses"}],
+ "links":[{"name":"TC-202","type":"tms"}],
+ "steps":[{"name":"Total is 16.49","status":"failed","steps":[{"name":"Expense total reads \"Total: $16.49\"","status":"failed","steps":[]}]}],
+ "attachments":[{"name":"logcat (adb logcat -d -t 2000)","source":"logcat-1.txt","type":"text/plain"},{"name":"Screenshot on failure","source":"s.png","type":"image/png"}]}

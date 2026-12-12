@@ -1,0 +1,3 @@
+12-12 10:00:01.100  1234  1234 I TestRunner: started: addDecimalExpenses_totalIsExact(com.qa.taskexpense.tests.ExpenseFlowTest)
+12-12 10:00:03.500  1234  1234 D com.qa.taskexpense: Repository.addExpense amount=10.99 token=abc123SECRETvalue9999
+12-12 10:00:05.900  1234  1234 E TestRunner: failed: addDecimalExpenses_totalIsExact
